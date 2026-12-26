@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Birthday Surprise for Noor 🎀</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg-stripes"></div>
+  <div class="floating-decor" id="floatingDecor"></div>
+
+  <!-- PAGE 1: WELCOME CAMERA -->
+  <section class="page active" id="page1">
+    <div class="top-stickers">
+      <span class="sticker flower">🌺</span>
+      <span class="badge-script">Favorite Person</span>
+      <span class="sticker flower">🌸</span>
+    </div>
+
+    <div class="welcome-grid">
+      <div class="camera-body">
+        <div class="camera-top-bar">
+          <div class="camera-lens-flash"></div>
+          <div class="camera-viewfinder"></div>
+          <div class="camera-shutter"></div>
+        </div>
+        <div class="camera-main">
+          <div class="camera-screen">
+            <img id="img-cam" alt="Favorite Person" />
+            <div class="rec-dot">● REC</div>
+          </div>
+          <div class="camera-controls">
+            <div class="d-pad">
+              <span>▲</span>
+              <div><span>◀</span><span class="ok-btn">OK</span><span>▶</span></div>
+              <span>▼</span>
+            </div>
+            <div class="cam-note">You are my best friend and my soul 💗</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="welcome-right">
+        <h1 class="cutout-title">
+          <span>DO</span> <span>YOU</span><br />
+          <span>WANT</span> <span>A</span><br />
+          <span class="highlight-pink">SURPRISE??</span>
+        </h1>
+
+        <div class="btn-row">
+          <button class="pill-btn yes-btn" onclick="goToPage('page3')">YES !!</button>
+          <button class="pill-btn no-btn" onclick="goToPage('page2')">NO!!</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PAGE 2: NO TRY AGAIN (WITH ANGRY CAT MEME) -->
+  <section class="page" id="page2">
+    <div class="no-grid">
+      <div class="cat-box">
+        <img id="img-angry-cat" class="angry-cat-img" alt="Angry Cat Meme" />
+        <div class="cat-caption">HOW DARE YOU CLICK NO?! 😾💢</div>
+      </div>
+      <div class="no-right">
+        <h1 class="cutout-title big-red">
+          <span>NOOOO!!!</span><br />
+          <span>TRY</span> <span>AGAIN</span>
+        </h1>
+        <div class="back-row">
+          <span class="heart-icon">💖</span>
+          <button class="pill-btn back-btn" onclick="goToPage('page1')">&lt;&lt;BACKK</button>
+          <span class="heart-icon">💖</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PAGE 3: PASSCODE -->
+  <section class="page" id="page3">
+    <div class="passcode-grid">
+      <div class="heart-frame-wrap">
+        <div class="lace-heart">
+          <img id="img-heart" alt="Couple" />
+        </div>
+        <div class="teddy-sticker">🧸💐</div>
+      </div>
+
+      <div class="keypad-card">
+        <div class="keypad-header">ENTER PASSCODE 🔒</div>
+        <div class="passcode-dots" id="passcodeDots">
+          <span></span><span></span><span></span><span></span>
+        </div>
+        <div class="passcode-hint" id="passcodeHint">Hint: Special Date (4 digits)</div>
+        <div class="keypad-grid">
+          <button onclick="pressKey('1')">1</button>
+          <button onclick="pressKey('2')">2</button>
+          <button onclick="pressKey('3')">3</button>
+          <button onclick="pressKey('4')">4</button>
+          <button onclick="pressKey('5')">5</button>
+          <button onclick="pressKey('6')">6</button>
+          <button onclick="pressKey('7')">7</button>
+          <button onclick="pressKey('8')">8</button>
+          <button onclick="pressKey('9')">9</button>
+          <button class="fn-key" onclick="clearPasscode()">⌫</button>
+          <button onclick="pressKey('0')">0</button>
+          <button class="fn-key" onclick="checkPasscode()">♥</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PAGE 4: HAPPY BIRTHDAY SCRAPBOOK -->
+  <section class="page" id="page4">
+    <div class="scrapbook-layout">
+      <div class="scrap-top">
+        <div class="mini-cam">📷✨</div>
+        <div class="polaroid tilt-left">
+          <img id="img-scrap1" alt="Memory 1" />
+          <p>"All mine!"</p>
+        </div>
+        <div class="polaroid tilt-right">
+          <img id="img-scrap2" alt="Memory 2" />
+          <p>"All yours!"</p>
+        </div>
+        <div class="sticky-note pink-note">
+          Making memories with you is my favorite thing to do. 🎀
+        </div>
+      </div>
+
+      <div class="scrap-bottom">
+        <div class="sticky-note cream-note">
+          "You are my sun, my moon, and all of my stars." ✨
+        </div>
+        <div class="polaroid tilt-slight">
+          <img id="img-scrap3" alt="Memory 3" />
+          <p>Forever & Always 💗</p>
+        </div>
+        <div class="hbd-banner">
+          <div class="hbd-word">
+            <span class="b1">H</span><span class="b2">A</span><span class="b3">P</span><span class="b4">P</span><span class="b5">Y</span>
+          </div>
+          <div class="hbd-word">
+            <span class="b2">B</span><span class="b4">I</span><span class="b1">R</span><span class="b5">T</span><span class="b3">H</span><span class="b2">D</span><span class="b4">A</span><span class="b1">Y</span>
+          </div>
+        </div>
+      </div>
+
+      <button class="next-link" onclick="goToPage('page5')">Next&gt;&gt;</button>
+    </div>
+  </section>
+
+  <!-- PAGE 5: ENVELOPE -->
+  <section class="page" id="page5">
+    <div class="bunting">🎏🎀🎉🎀🎏</div>
+    <div class="envelope-grid">
+      <div class="party-cat">
+        <div class="cat-face">🥳🐱</div>
+        <div class="bouquet">💐</div>
+      </div>
+
+      <div class="envelope-wrap" onclick="openLetter()">
+        <div class="envelope">
+          <div class="env-flap"></div>
+          <div class="env-pocket"></div>
+          <div class="env-heart">💗</div>
+        </div>
+        <div class="click-label">click 👆</div>
+      </div>
+
+      <div class="letter-title-box">
+        <div class="flowers-row">🌸 🌼 🌺</div>
+        <h2 class="cutout-title small-title">
+          <span>LETTER</span><br />
+          <span>FOR</span> <span>YOU</span>
+        </h2>
+      </div>
+    </div>
+  </section>
+
+  <!-- PAGE 6: LOVE LETTER -->
+  <section class="page" id="page6">
+    <div class="letter-sheet">
+      <div class="letter-photos">
+        <div class="polaroid tilt-left">
+          <img id="img-let1" alt="Moment 1" />
+        </div>
+        <div class="polaroid tilt-right">
+          <img id="img-let2" alt="Moment 2" />
+        </div>
+        <div class="bouquet-sticker">💐🎀</div>
+      </div>
+
+      <div class="letter-text-area">
+        <div id="typedLetter" class="handwriting-text"></div>
+        <button class="next-link bottom-right" id="letterNextBtn" onclick="goToPage('page7')">Next&gt;&gt;</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- PAGE 7: MY PRETTY GIRL COLLAGE -->
+  <section class="page" id="page7">
+    <div class="gallery-header">
+      <span class="sticker">🌺</span>
+      <h1 class="cutout-title">
+        <span>MY</span> <span class="highlight-pink">PRETTY</span> <span>GIRL</span>
+      </h1>
+      <span class="sticker">🎀</span>
+    </div>
+
+    <div class="collage-grid">
+      <div class="polaroid tilt-left">
+        <img id="img-gal1" alt="Gallery 1" />
+        <p class="script-cap">Happy Birthday 🎂</p>
+      </div>
+
+      <div class="polaroid center-featured">
+        <img id="img-gal2" alt="Gallery 2" />
+        <p class="script-cap">My Favorite Soul 💗</p>
+      </div>
+
+      <div class="polaroid tilt-right">
+        <img id="img-gal3" alt="Gallery 3" />
+        <p class="script-cap">I love you, forever and always 💖</p>
+      </div>
+
+      <div class="polaroid tilt-right">
+        <img id="img-gal4" alt="Gallery 4" />
+        <p class="script-cap">Every moment with you ✨</p>
+      </div>
+
+      <div class="polaroid tilt-left">
+        <img id="img-gal5" alt="Gallery 5" />
+        <p class="script-cap">Always by your side 🫂</p>
+      </div>
+    </div>
+
+    <div class="next-finale-wrap">
+      <button class="pill-btn yes-btn" onclick="openCurtainFinale()">Next&gt;&gt; ✨</button>
+    </div>
+  </section>
+
+  <!-- PAGE 8: GRAND CURTAIN REVEAL FINALE -->
+  <section class="page" id="page8">
+    <div class="curtain-stage" id="curtainStage">
+      <div class="curtain-valance"></div>
+      <div class="curtain curtain-left"></div>
+      <div class="curtain curtain-right"></div>
+
+      <div class="finale-card">
+        <div class="finale-crown">👑🎀✨</div>
+        <h1 class="finale-heading">HAPPY BIRTHDAY MY NOOORRROORRO</h1>
+        <div class="finale-divider">💗 🌷 💗</div>
+        <p class="finale-message">
+          I NEVER WANT TO BE AWAY FROM YOU , NOR DO I EVER WANT TO LOOSE YOU
+        </p>
+        <div class="finale-ily">ILYSSSSSSMMMMMM 🥹💖🫂</div>
+
+        <button class="pill-btn replay-finale-btn" onclick="goToPage('page1')">Replay Surprise ↻</button>
+      </div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
